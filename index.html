@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1" />
+<meta name="theme-color" content="#0f172a" />  
+<title>FLAIRE — The AI that understands how you learn</title>
+<meta name="description" content="FLAIRE — An AI-powered, Flutter + Firebase learning companion. Glassmorphism UI, 80+ screens, 25+ features. Production-ready and available for acquisition." />
+<meta name="keywords" content="FLAIRE, AI tutor, Flutter, Firebase, EdTech, buy app, sell app, education app" />
+<link rel="canonical" href="https://flairesale.example/" />
+<meta name="robots" content="index, follow" />  
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="FLAIRE — The AI that understands how you learn" />
+<meta property="og:description" content="AI-powered adaptive study companion built with Flutter + Firebase, 80+ screens, ChatGPT & Hugging Face integrations. Available for acquisition." />
+<meta property="og:url" content="https://flairesale.example/" />
+<meta property="og:image" content="https://flairesale.example/og-image.png" />  
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="FLAIRE — The AI that understands how you learn" />
+<meta name="twitter:description" content="Production-ready AI tutoring app (Flutter + Firebase). Built-in CEAT, voice chat, document→flashcards, battles, analytics. For sale." />  
+
+<!-- Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "FLAIRE",
+  "image": "https://flairesale.example/og-image.png",
+  "description": "FLAIRE — An AI-powered, adaptive learning app built with Flutter + Firebase. 80+ screens, 25+ features, integrated with ChatGPT and Hugging Face.",
+  "brand": {
+    "@type": "Organization",
+    "name": "FLAIRE Labs"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://flairesale.example/",
+    "priceCurrency": "USD",
+    "price": "250000",
+    "availability": "https://schema.org/InStock"
+  }
+}
+</script>
+
+<!-- CSS: Glassmorphism, gradients, motion -->
+<style>
+:root{
+  --bg:#0b1020;
+  --glass-bg:rgba(255,255,255,0.06);
+  --accent1:#6ee7b7;
+  --accent2:#7c3aed;
+  --muted:#9aa4bf;
+  --card-shade:rgba(255,255,255,0.03);
+  --transition:0.35s cubic-bezier(.4,0,.2,1);
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial;background:linear-gradient(180deg,#071022 0%,#071226 50%,#07102a 100%);color:#e6eef8;line-height:1.45;-webkit-font-smoothing:antialiased;scroll-behavior:smooth}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1100px;margin:28px auto;padding:28px}
+
+/* Header */
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;position:sticky;top:0;background:rgba(11,16,32,0.85);backdrop-filter:blur(12px);z-index:1000;padding:12px 28px;border-radius:12px}
+.brand{display:flex;gap:12px;align-items:center}
+.logo{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,var(--accent1),var(--accent2));display:flex;align-items:center;justify-content:center;font-weight:700;color:#061025;box-shadow:0 6px 18px rgba(124,58,237,0.12);transition:transform var(--transition)}
+.logo:hover{transform:scale(1.1) rotate(5deg)}
+nav{display:flex;gap:14px;align-items:center}
+.btn{padding:10px 14px;border-radius:12px;background:linear-gradient(90deg,var(--accent2),#3b82f6);color:#fff;font-weight:600;border:none;cursor:pointer;transition:all var(--transition)}
+.btn:hover{filter:brightness(1.15);transform:translateY(-2px)}
+.cta-outline{padding:8px 12px;border-radius:10px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:var(--muted);transition:all var(--transition)}
+.cta-outline:hover{background:rgba(124,58,237,0.1);color:#fff;transform:translateY(-1px)}
+
+/* Hero */
+.hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-top:28px;opacity:0;transform:translateY(24px);animation:fadeInUp 1s forwards 0.3s}
+@keyframes fadeInUp{to{opacity:1;transform:translateY(0)}}
+.hero-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);backdrop-filter:blur(12px);border-radius:20px;padding:28px;box-shadow:0 12px 40px var(--card-shade);border:1px solid rgba(255,255,255,0.04);transition:transform var(--transition)}
+.hero-card:hover{transform:translateY(-4px) scale(1.01)}
+.kicker{color:var(--accent1);font-weight:700;font-size:12px;padding:6px 8px;border-radius:8px;background:rgba(110,231,183,0.04);display:inline-block}
+.hero h2{margin:12px 0 8px;font-size:32px}
+.hero p{color:var(--muted);margin:0 0 18px}
+.hero .actions{display:flex;gap:12px;align-items:center}
+
+/* Features */
+.features{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:18px}
+.feature{padding:12px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);border:1px solid rgba(255,255,255,0.03);transition:transform var(--transition),box-shadow var(--transition)}
+.feature:hover{transform:translateY(-4px);box-shadow:0 12px 20px rgba(124,58,237,0.25)}
+.feature h4{margin:0 0 6px;font-size:14px}
+.feature p{margin:0;color:var(--muted);font-size:13px}
+
+/* Mockup */
+.mockup{height:520px;border-radius:18px;background:linear-gradient(180deg, rgba(124,58,237,0.18), rgba(59,130,246,0.06));display:flex;align-items:center;justify-content:center;color:#061025;font-weight:700;overflow:hidden;transition:transform var(--transition)}
+.mockup:hover{transform:rotateY(6deg)}
+.mockup .phone{width:280px;height:520px;border-radius:26px;background:linear-gradient(180deg,#0f172a,#07203a);box-shadow:0 20px 40px rgba(2,6,23,0.7);display:flex;flex-direction:column;overflow:hidden}
+.mockup .screen{flex:1;padding:18px;overflow:hidden}
+
+/* Sections */
+.section{margin-top:48px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.card{padding:18px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);border:1px solid rgba(255,255,255,0.03);transition:transform var(--transition),box-shadow var(--transition)}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 24px rgba(124,58,237,0.2)}
+
+/* Footer */
+footer{margin-top:40px;padding:18px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.01), transparent);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+
+/* Responsive */
+@media (max-width:980px){.hero{grid-template-columns:1fr}.mockup{order:2}.mockup .phone{width:220px;height:420px}.cards{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.wrap{padding:18px}nav{display:none}.cards{grid-template-columns:1fr}.grid-3{grid-template-columns:1fr}}
+a:focus, button:focus{outline:3px solid rgba(124,58,237,0.25);outline-offset:3px}
+</style>
+</head>
+
+<body>
+<div class="wrap">
+
+<header>
+  <div class="brand">
+    <div class="logo">F</div>
+    <div>
+      <h1>FLAIRE</h1>
+      <div style="font-size:12px;color:var(--muted)">AI-powered adaptive learning • Flutter + Firebase</div>
+    </div>
+  </div>
+  <nav>
+    <a href="#features" class="cta-outline">Features</a>
+    <a href="#demo" class="cta-outline">Demo</a>
+    <a href="#buy" class="btn">Contact to Buy</a>
+    <button id="themeToggle" class="cta-outline">Toggle Theme</button>
+  </nav>
+</header>
+
+<main class="hero">
+  <div class="hero-card">
+    <div class="kicker">For Sale — Fully-built Product</div>
+    <h2>FLAIRE — The AI that understands how you learn</h2>
+    <p>Cross-platform learning platform (Flutter + Firebase) with 80+ screens, ChatGPT & Hugging Face integrations, CEAT adaptive tutor, document→flashcards pipeline, voice-first tutoring, and gamified battles.</p>
+
+    <div class="actions">
+      <a href="#demo" class="btn">Watch Demo</a>
+      <a href="#buy" class="cta-outline">Request Sales Kit</a>
+    </div>
+
+    <div class="features" style="margin-top:22px">
+      <div class="feature"><h4>AI + Personalization</h4><p>CEAT pedagogy engine, tailored prompts, adaptive difficulty.</p></div>
+      <div class="feature"><h4>Document → Flashcards</h4><p>Upload PDFs, extract concepts, preview & batch-save flashcards.</p></div>
+      <div class="feature"><h4>Scalable & Cost-Efficient</h4><p>Serverless Firebase architecture optimized for low-cost ML inference routing.</p></div>
+      <div class="feature"><h4>30+ Notifications</h4><p>Deep links, quiet hours, prioritization channels ready to configure.</p></div>
+    </div>
+
+    <div style="margin-top:18px;color:var(--muted);font-size:13px">Asking range: <strong>$180k — $400k</strong> (open to offers)</div>
+  </div>
+
+  <div class="mockup" aria-label="FLAIRE app mockup">
+    <div class="phone" role="img">
+      <div style="height:72px;display:flex;align-items:center;justify-content:center;border-bottom:1px solid rgba(255,255,255,0.02);">FLAIRE</div>
+      <div class="screen">
+        <svg width="100%" height="100%" viewBox="0 0 360 640" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs><linearGradient id="g1" x1="0" x2="1" y1="0" y2="1"><stop offset="0%" stop-color="#7c3aed" stop-opacity="0.9"/><stop offset="100%" stop-color="#3b82f6" stop-opacity="0.9"/></linearGradient></defs>
+          <rect x="8" y="12" width="344" height="616" rx="20" fill="#06102a" stroke="rgba(255,255,255,0.04)"/>
+          <rect x="26" y="36" width="308" height="48" rx="10" fill="url(#g1)"/>
+          <rect x="26" y="100" width="308" height="40" rx="8" fill="#07162b"/>
+          <rect x="26" y="156" width="220" height="120" rx="12" fill="#07203a"/>
+          <rect x="26" y="292" width="308" height="44" rx="10" fill="#07162b"/>
+          <rect x="26" y="352" width="308" height="120" rx="12" fill="#07203a"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- JS -->
+<script>
+document.querySelectorAll('a[href^="mailto:"]').forEach(el=>el.addEventListener('click',()=>console.log('email-click')));
+
+// Smooth scrolling offset for sticky header
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',e=>{
+    e.preventDefault();
+    document.querySelector(a.getAttribute('href')).scrollIntoView({behavior:'smooth',block:'start'});
+  });
+});
+
+// Download PDF
+function downloadKit(){
+  const pdfUrl = 'data:application/pdf;base64,JVBERi0xLjQKJcfs...';
+  const a = document.createElement('a');
+  a.href = pdfUrl;
+  a.download = 'FLAIRE_Sales_OnePager.pdf';
+  document.body.appendChild(a); a.click(); a.remove();
+}
+
+// Theme toggle
+const themeToggle = document.getElementById('themeToggle');
+themeToggle.addEventListener('click',()=>{
+  document.body.classList.toggle('light-mode');
+});
+</script>
+</div>
+</body>
+</html>
